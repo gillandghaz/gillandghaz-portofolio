@@ -1,0 +1,6 @@
+# File sistem operasi
+.DB_Store
+Thumbs.db
+
+# Folder lokal vercel CLI
+.vercel
