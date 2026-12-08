@@ -3,7 +3,7 @@
    ========================================================== */
 
 :root {
-    /* warna mode terang. Mode gelap nanti cukup mengganti nilai di sini. */
+    /* Warna mode terang. Mode gelap nanti cukup mengganti nilai di sini. */
     --color-bg: #ffffff;
     --color-text: #0f172a;
     --color-text-muted: #475569;
@@ -155,7 +155,7 @@ a {
    ========================================================== */
 
 .hero {
-    padding-block: var(--space-xl)
+    padding-block: var(--space-xl);
 }
 
 .hero__title {
@@ -175,3 +175,4 @@ a {
         font-size: 2rem;
     }
 }
+
