@@ -26,6 +26,7 @@
     /* Tata letak */
     --container-max-width: 72rem;
     --container-padding: 1rem;
+    --header-height: 5rem;
 }
 
 /* ==========================================================
@@ -63,6 +64,13 @@ a {
     outline-offset: 3px;
 }
 
+/* Gulir halus hanya jika pengguna tidak meminta gerakan dikurangi */
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
 /* ==========================================================
    3. Tata letak
    ========================================================== */
@@ -77,9 +85,16 @@ a {
     padding-block: var(--space-lg);
 }
 
+/* Jarak saat melompat ke section, supaya judul tidak tertutup header lengket */
+main,
+.section {
+    scroll-margin-top: var(--header-height);
+}
+
 @media (min-width: 768px) {
     :root {
         --container-padding: 2rem;
+        --header-height: 4.25rem;
     }
 
     .section {
@@ -112,7 +127,11 @@ a {
 
 /* Header dan navigasi */
 .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
     border-bottom: 1px solid var(--color-border);
+    background-color: var(--color-bg);
 }
 
 .site-header__inner {
