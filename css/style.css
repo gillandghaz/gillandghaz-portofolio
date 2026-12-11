@@ -71,6 +71,16 @@ a {
     }
 }
 
+/* Tombol tidak mewarisi font halaman secara bawaan browser */
+button {
+    font: inherit;
+}
+
+/* Atribut hidden selalu menang, walaupun class lain mengatur display */
+[hidden] {
+    display: none !important;
+}
+
 /* Menyembunyikan teks secara visual, tetapi tetap dibaca pembaca layar */
 .visually-hidden {
     position: absolute;
@@ -430,6 +440,17 @@ main,
     font-size: 0.875rem;
 }
 
+/* Salin email: tombol dan pesan status di bawahnya */
+.copy-email {
+    margin-top: var(--space-md);
+}
+
+.copy-email__status {
+    min-height: 1.6em;
+    margin: var(--space-xs) 0 0;
+    color: var(--color-text-muted);
+}
+
 /* ==========================================================
    5. Section
    ========================================================== */
@@ -515,6 +536,43 @@ main,
     font-size: 1.125rem;
 }
 
+/* Kontak: tautan bertumpuk, area sentuh minimal 44px */
+.contact-list {
+    margin: var(--space-md) 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.contact-list__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    font-weight: var(--font-weight-bold);
+}
+
+/* Footer */
+.site-footer {
+    border-top: 1px solid var(--color-border);
+}
+
+.site-footer__inner {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    padding-block: var(--space-md);
+}
+
+.site-footer__text {
+    margin: 0;
+    color: var(--color-text-muted);
+    font-size: 0.875rem;
+}
+
+.site-footer__top {
+    align-self: flex-start;
+    font-size: 0.875rem;
+}
+
 @media (min-width: 768px) {
     .hero__inner {
         flex-direction: row;
@@ -536,6 +594,18 @@ main,
 
     .skill-groups {
         grid-template-columns: repeat(3, 1fr);
+    }
+
+    .site-footer__inner {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        column-gap: var(--space-md);
+    }
+
+    /* Tautan "Kembali ke atas" didorong ke kanan */
+    .site-footer__top {
+        margin-left: auto;
     }
 }
 

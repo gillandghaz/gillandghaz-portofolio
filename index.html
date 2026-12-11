@@ -13,7 +13,7 @@
         <link rel="stylesheet" href="css/style.css">
         <script type="module" src="js/main.js"></script>
     </head>
-    <body>
+    <body id="top">
         <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
 
         <header class="site-header">
@@ -184,12 +184,27 @@
             <section class="section" id="contact" aria-labelledby="contact-title">
                 <div class="container">
                     <h2 class="section__title" id="contact-title">Kontak</h2>
+                    <p class="section__intro">Saya terbuka untuk berdiskusi tentang web development, belajar bersama, atau berkolaborasi dalam proyek. Silakan hubungi saya lewat salah satu kontak berikut.</p>
+                    <ul class="contact-list">
+                        <li><a class="contact-list__link" href="mailto:gillandghaz@gmail.com">gillandghaz@gmail.com</a></li>
+                        <li><a class="contact-list__link" href="https://github.com/gillandghaz" target="_blank" rel="noopener">GitHub · gillandghaz<span class="visually-hidden"> (tab baru)</span></a></li>
+                        <li><a class="contact-list__link" href="https://www.linkedin.com/in/gillandghaz/" target="_blank" rel="noopener">LinkedIn · gillandghaz<span class="visually-hidden"> (tab baru)</span></a></li>
+                    </ul>
+                    <!-- Tombol tersembunyi sampai JavaScript memastikan browser bisa menyalin teks -->
+                    <div class="copy-email">
+                        <button class="button button--secondary copy-email__button" type="button" hidden>Salin email</button>
+                        <p class="copy-email__status" aria-live="polite"></p>
+                    </div>
                 </div>
             </section>
         </main>
 
         <footer class="site-footer">
-            <!-- Isi footer ditambahkan di tahap berikutnya -->
+            <div class="container site-footer__inner">
+                <p class="site-footer__text">© 2026 Gilland Ghazali Hartono</p>
+                <p class="site-footer__text">Dibuat dengan HTML, CSS, dan JavaScript.</p>
+                <a class="site-footer__top" href="#top">Kembali ke atas</a>
+            </div>
         </footer>
     </body>
 </html>
