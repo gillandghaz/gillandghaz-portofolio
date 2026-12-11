@@ -25,7 +25,7 @@
     --space-md: 1.5rem;
     --space-lg: 3rem;
     --space-xl: 5rem;
-    --space-section: 2rem;;
+    --space-section: 2rem;
 
     /* Tata letak */
     --container-max-width: 72rem;
@@ -670,7 +670,7 @@ main,
     padding: var(--space-sm) var(--space-md);
     border: 1px solid var(--color-border);
     border-radius: 0.75rem;
-    background-color: var(--color-bg);
+    background-color: var(--color-surface);
     font-size: 1.125rem;
     font-weight: var(--font-weight-bold);
     text-decoration: none;
