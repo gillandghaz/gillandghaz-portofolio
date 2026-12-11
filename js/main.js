@@ -1,2 +1,4 @@
-// Titik masuk Javascript website.
-// Modul dari folder js/modules/ akan di-import di sini mulai tahap berikutnya.
+// Titik masuk JavaScript website.
+import { initNav } from "./modules/nav.js";
+
+initNav();
