@@ -770,13 +770,12 @@ main,
         flex-direction: row;
     }
 
-    /* Gambar mengisi penuh tinggi kartu; cover memotong tepi, tanpa ruang kosong */
+    /* Gambar tampil utuh (16:9) di tengah kolomnya; ruang di atas dan bawah memakai latar surface kartu */
     .card--featured .card__image {
         flex-shrink: 0;
-        align-self: stretch;
+        align-self: center;
         width: 50%;
-        aspect-ratio: auto;
-        border-right: 1px solid var(--color-border);
+        object-fit: contain;
         border-bottom: 0;
     }
 }
