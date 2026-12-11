@@ -252,12 +252,94 @@ main,
    5. Section
    ========================================================== */
 
+/* Tombol: link yang tampil seperti tombol */
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    padding: var(--space-xs) var(--space-md);
+    border: 2px solid var(--color-accent);
+    border-radius: 0.5rem;
+    font-weight: var(--font-weight-bold);
+    text-decoration: none;
+}
+
+.button--primary {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+.button--primary:hover {
+    background-color: var(--color-bg);
+    color: var(--color-accent);
+}
+
+.button--secondary {
+    background-color: var(--color-bg);
+    color: var(--color-accent);
+}
+
+.button--secondary:hover {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .button {
+        transition: background-color 0.15s ease, color 0.15s ease;
+    }
+}
+
 .hero {
     padding-block: var(--space-xl);
 }
 
+.hero__inner {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.hero__content {
+    flex: 1;
+}
+
+.hero__greeting {
+    margin: 0 0 var(--space-xs);
+    color: var(--color-text-muted);
+    font-weight: var(--font-weight-bold);
+}
+
 .hero__title {
     font-size: 2rem;
+}
+
+.hero__meta {
+    margin: var(--space-sm) 0 0;
+    color: var(--color-text-muted);
+}
+
+.hero__tagline {
+    margin: var(--space-sm) 0 0;
+    font-size: 1.125rem;
+}
+
+.hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+    margin-top: var(--space-md);
+}
+
+/* Di HP foto tampil di atas teks, walaupun di HTML ditulis setelah teks */
+.hero__photo {
+    order: -1;
+    flex-shrink: 0;
+    width: 10rem;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
 }
 
 .section__title {
@@ -265,12 +347,21 @@ main,
 }
 
 @media (min-width: 768px) {
+    .hero__inner {
+        flex-direction: row;
+        align-items: center;
+    }
+
     .hero__title {
         font-size: 3rem;
+    }
+
+    .hero__photo {
+        order: 0;
+        width: 16rem;
     }
 
     .section__title {
         font-size: 2rem;
     }
 }
-

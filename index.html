@@ -5,7 +5,6 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Gilland Ghazali Hartono — Portofolio</title>
         <meta name="description" content="Portofolio Gilland Ghazali Hartono, mahasiswa Teknik Informatika Universitas Sriwijaya yang sedang belajar web development.">
-        <script>document.documentElement.classList.add("js");</script>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&display=swap">
@@ -18,11 +17,7 @@
         <header class="site-header">
             <div class="container site-header__inner">
                 <a class="site-header__brand" href="#top">Gilland</a>
-                <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-                    <span class="nav-toggle__icon" aria-hidden="true"></span>
-                    <span class="nav-toggle__label visually-hidden">Buka menu</span>
-                </button>
-                <nav class="site-nav" id="site-nav">
+                <nav class="site-nav">
                     <ul class="site-nav__list">
                         <li><a class="site-nav__link" href="#about">Tentang</a></li>
                         <li><a class="site-nav__link" href="#projects">Proyek</a></li>
@@ -37,8 +32,18 @@
 
         <main id="main-content">
             <section class="hero" aria-labelledby="hero-title">
-                <div class="container">
-                    <h1 class="hero__title" id="hero-title">Gilland Ghazali Hartono</h1>
+                <div class="container hero__inner">
+                    <div class="hero__content">
+                        <p class="hero__greeting">Halo, saya</p>
+                        <h1 class="hero__title" id="hero-title">Gilland Ghazali Hartono</h1>
+                        <p class="hero__meta">Mahasiswa Teknik Informatika · Universitas Sriwijaya · Angkatan 2026</p>
+                        <p class="hero__tagline">Belajar membangun web dari dasar, dan sudah ikut berkontribusi di proyek tim nyata.</p>
+                        <div class="hero__actions">
+                            <a class="button button--primary" href="#projects">Lihat Proyek</a>
+                            <a class="button button--secondary" href="#contact">Hubungi Saya</a>
+                        </div>
+                    </div>
+                    <img class="hero__photo" src="assets/images/profile-photo.webp" alt="Foto Gilland Ghazali Hartono" width="640" height="640">
                 </div>
             </section>
 
