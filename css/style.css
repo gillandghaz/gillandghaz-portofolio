@@ -10,6 +10,9 @@
     --color-border: #e2e8f0;
     --color-accent: #1d4ed8;
     --color-on-accent: #ffffff;
+    --color-surface: #f8fafc;
+    --color-accent-soft: rgba(29, 78, 216, 0.08);
+    --color-shadow: rgba(15, 23, 42, 0.12);
 
     /* Tipografi */
     --font-family-base: "Plus Jakarta Sans", system-ui, sans-serif;
@@ -22,6 +25,7 @@
     --space-md: 1.5rem;
     --space-lg: 3rem;
     --space-xl: 5rem;
+    --space-section: 2rem;;
 
     /* Tata letak */
     --container-max-width: 72rem;
@@ -37,6 +41,9 @@
     --color-border: #334155;
     --color-accent: #60a5fa;
     --color-on-accent: #0f172a;
+    --color-surface: #1e293b;
+    --color-accent-soft: rgba(96, 165, 250, 0.12);
+    --color-shadow: rgba(0, 0, 0, 0.45);
     color-scheme: dark;
 }
 
@@ -116,7 +123,12 @@ button {
 }
 
 .section {
-    padding-block: var(--space-lg);
+    padding-block: var(--space-section);
+}
+
+/* Section berlatar surface, selang-seling dengan latar biasa */
+.section--surface {
+    background-color: var(--color-surface);
 }
 
 /* Jarak saat melompat ke section, supaya judul tidak tertutup header lengket */
@@ -129,10 +141,22 @@ main,
     :root {
         --container-padding: 2rem;
         --header-height: 4.25rem;
+        --space-section: 3.25rem;
+    }
+}
+
+/* Layar lebar: judul di kolom kiri, isi di kolom kanan (Tentang dan Kontak) */
+@media (min-width: 1024px) {
+    .section__split {
+        display: grid;
+        grid-template-columns: minmax(14rem, 1fr) 2fr;
+        column-gap: var(--space-lg);
+        align-items: start;
     }
 
-    .section {
-        padding-block: var(--space-xl);
+    .section__split .prose,
+    .section__body > :first-child {
+        margin-top: 0;
     }
 }
 
@@ -369,10 +393,11 @@ main,
 }
 
 .tag {
-    padding: 0.125rem var(--space-xs);
+    padding: 0.25rem 0.75rem;
     border: 1px solid var(--color-border);
     border-radius: 999px;
-    font-size: 0.875rem;
+    background-color: var(--color-bg);
+    font-size: 0.9375rem;
 }
 
 /* Kartu: gambar di atas, isi di bawah */
@@ -382,8 +407,26 @@ main,
     height: 100%;
     overflow: hidden;
     border: 1px solid var(--color-border);
-    border-radius: 0.75rem;
-    background-color: var(--color-bg);
+    border-radius: 1rem;
+    background-color: var(--color-surface);
+    box-shadow: 0 1px 3px var(--color-shadow);
+}
+
+.card:hover,
+.card:focus-within {
+    box-shadow: 0 0.75rem 1.75rem var(--color-shadow);
+}
+
+/* Kartu naik sedikit saat disorot, hanya jika pengguna tidak meminta gerakan dikurangi */
+@media (prefers-reduced-motion: no-preference) {
+    .card {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover,
+    .card:focus-within {
+        transform: translateY(-0.25rem);
+    }
 }
 
 /* Rasio 16:9 dijaga; cover memotong tepi, bukan menggepengkan gambar */
@@ -502,8 +545,10 @@ main,
    5. Section
    ========================================================== */
 
+/* Latar hero: gradien lembut dari aksen transparan ke warna latar */
 .hero {
-    padding-block: var(--space-xl);
+    padding-block: var(--space-lg);
+    background-image: linear-gradient(160deg, var(--color-accent-soft), var(--color-bg) 70%);
 }
 
 .hero__inner {
@@ -524,6 +569,7 @@ main,
 
 .hero__title {
     font-size: 2rem;
+    letter-spacing: -0.02em;
 }
 
 .hero__meta {
@@ -551,10 +597,26 @@ main,
     height: auto;
     border-radius: 50%;
     object-fit: cover;
+    /* Cincin: celah warna latar, lalu garis aksen, lalu bayangan */
+    box-shadow:
+        0 0 0 0.25rem var(--color-bg),
+        0 0 0 0.5rem var(--color-accent),
+        0 1rem 2.5rem var(--color-shadow);
 }
 
 .section__title {
     font-size: 1.5rem;
+}
+
+/* Garis aksen pendek di bawah judul: hanya hiasan, tanpa teks */
+.section__title::after {
+    content: "";
+    display: block;
+    width: 3rem;
+    height: 0.25rem;
+    margin-top: var(--space-xs);
+    border-radius: 999px;
+    background-color: var(--color-accent);
 }
 
 .section__intro {
@@ -578,28 +640,56 @@ main,
     margin-top: var(--space-md);
 }
 
+/* Tiap kelompok skill tampil sebagai kartu kecil */
+.skill-group {
+    padding: var(--space-md);
+    border: 1px solid var(--color-border);
+    border-radius: 1rem;
+    background-color: var(--color-surface);
+}
+
 .skill-group__title {
     margin: 0 0 var(--space-xs);
     font-size: 1.125rem;
 }
 
-/* Kontak: tautan bertumpuk, area sentuh minimal 44px */
+/* Kontak: tiap tautan tampil sebagai baris berbingkai yang mudah disentuh */
 .contact-list {
+    display: grid;
+    gap: var(--space-sm);
     margin: var(--space-md) 0 0;
     padding: 0;
     list-style: none;
 }
 
 .contact-list__link {
-    display: inline-flex;
+    display: flex;
     align-items: center;
-    min-height: 2.75rem;
+    gap: var(--space-sm);
+    min-height: 3.5rem;
+    padding: var(--space-sm) var(--space-md);
+    border: 1px solid var(--color-border);
+    border-radius: 0.75rem;
+    background-color: var(--color-bg);
+    font-size: 1.125rem;
     font-weight: var(--font-weight-bold);
+    text-decoration: none;
+    overflow-wrap: anywhere;
 }
 
-/* Footer */
+.contact-list__link:hover {
+    border-color: var(--color-accent);
+    text-decoration: underline;
+}
+
+.contact-list__icon {
+    flex-shrink: 0;
+}
+
+/* Footer: garis atas dan latar surface sebagai penutup halaman */
 .site-footer {
     border-top: 1px solid var(--color-border);
+    background-color: var(--color-surface);
 }
 
 .site-footer__inner {
@@ -621,6 +711,10 @@ main,
 }
 
 @media (min-width: 768px) {
+    .hero {
+        padding-block: var(--space-xl);
+    }
+
     .hero__inner {
         flex-direction: row;
         align-items: center;
@@ -659,6 +753,10 @@ main,
 /* Breakpoint kedua 1024px: di bawah lebar ini, tiga kolom hanya menyisakan
    sekitar 218px per kartu (di lebar 768px), terlalu sempit untuk teks dan dua tombol. */
 @media (min-width: 1024px) {
+    .hero__title {
+        font-size: 3.75rem;
+    }
+
     .project-list {
         grid-template-columns: repeat(3, 1fr);
     }
@@ -672,10 +770,12 @@ main,
         flex-direction: row;
     }
 
+    /* Gambar mengisi penuh tinggi kartu; cover memotong tepi, tanpa ruang kosong */
     .card--featured .card__image {
         flex-shrink: 0;
-        align-self: center;
+        align-self: stretch;
         width: 50%;
+        aspect-ratio: auto;
         border-right: 1px solid var(--color-border);
         border-bottom: 0;
     }
