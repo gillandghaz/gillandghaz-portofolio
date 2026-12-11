@@ -291,6 +291,20 @@ main,
     }
 }
 
+/* Teks panjang: lebar baris dibatasi supaya nyaman dibaca */
+.prose {
+    max-width: 65ch;
+    margin-top: var(--space-md);
+}
+
+.prose p {
+    margin: 0;
+}
+
+.prose p + p {
+    margin-top: var(--space-sm);
+}
+
 .hero {
     padding-block: var(--space-xl);
 }
