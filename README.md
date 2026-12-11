@@ -14,6 +14,7 @@ Website portofolio satu halaman yang dibuat dengan HTML, CSS, dan JavaScript mur
   - Jika belum ada pilihan, tema mengikuti setelan sistem (`prefers-color-scheme`).
   - Tema dipasang oleh script kecil di `<head>` sebelum CSS dimuat, jadi tidak ada kedip.
 - **Responsif mobile-first:** gaya dasar untuk HP, lalu diperluas di breakpoint 768px dan 1024px.
+- **Gerakan dikurangi:** gulir halus, transisi warna tombol, dan efek naik kartu proyek hanya aktif jika pengguna tidak meminta gerakan dikurangi di setelan sistem (`prefers-reduced-motion`).
 - **Skip link:** link "Lewati ke konten utama" muncul saat ditekan Tab pertama kali.
 - **HTML semantik:** `<header>`, `<nav>`, `<main>`, `<section>` dengan judul yang terhubung lewat `aria-labelledby`, `<footer>`, dan `<time>` untuk tanggal.
 
