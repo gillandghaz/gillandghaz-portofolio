@@ -1,6 +1,6 @@
-// Modul navigasi: mengatur tombol menu (hamburger) di layar kecil
+// Modul navigasi: mengatur tombol menu (hamburger) di layar kecil.
 
-// Teks label harus sama persis dengan konten-web.md bagian 1.
+// Teks label harus sama persis dengan Konten-web.md bagian 1.
 const LABEL_OPEN_MENU = "Buka menu";
 const LABEL_CLOSE_MENU = "Tutup menu";
 
@@ -44,7 +44,7 @@ export function initNav() {
     });
 
     // Fokus keluar dari panel ke elemen lain di halaman: tutup menu,
-    // Supaya elemen yang difokus tidak tertutup panel.
+    // supaya elemen yang difokus tidak tertutup panel.
     menu.addEventListener("focusout", (event) => {
         const nextFocus = event.relatedTarget;
 
@@ -54,7 +54,7 @@ export function initNav() {
         if (nextFocus === null || nextFocus === toggleButton || menu.contains(nextFocus)) {
             return;
         }
-        
+
         setMenuOpen(false);
     });
 
