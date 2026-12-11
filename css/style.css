@@ -393,10 +393,11 @@ main,
 }
 
 .tag {
-    padding: 0.125rem var(--space-xs);
+    padding: 0.25rem 0.75rem;
     border: 1px solid var(--color-border);
     border-radius: 999px;
-    font-size: 0.875rem;
+    background-color: var(--color-bg);
+    font-size: 0.9375rem;
 }
 
 /* Kartu: gambar di atas, isi di bawah */
@@ -639,28 +640,56 @@ main,
     margin-top: var(--space-md);
 }
 
+/* Tiap kelompok skill tampil sebagai kartu kecil */
+.skill-group {
+    padding: var(--space-md);
+    border: 1px solid var(--color-border);
+    border-radius: 1rem;
+    background-color: var(--color-surface);
+}
+
 .skill-group__title {
     margin: 0 0 var(--space-xs);
     font-size: 1.125rem;
 }
 
-/* Kontak: tautan bertumpuk, area sentuh minimal 44px */
+/* Kontak: tiap tautan tampil sebagai baris berbingkai yang mudah disentuh */
 .contact-list {
+    display: grid;
+    gap: var(--space-sm);
     margin: var(--space-md) 0 0;
     padding: 0;
     list-style: none;
 }
 
 .contact-list__link {
-    display: inline-flex;
+    display: flex;
     align-items: center;
-    min-height: 2.75rem;
+    gap: var(--space-sm);
+    min-height: 3.5rem;
+    padding: var(--space-sm) var(--space-md);
+    border: 1px solid var(--color-border);
+    border-radius: 0.75rem;
+    background-color: var(--color-bg);
+    font-size: 1.125rem;
     font-weight: var(--font-weight-bold);
+    text-decoration: none;
+    overflow-wrap: anywhere;
 }
 
-/* Footer */
+.contact-list__link:hover {
+    border-color: var(--color-accent);
+    text-decoration: underline;
+}
+
+.contact-list__icon {
+    flex-shrink: 0;
+}
+
+/* Footer: garis atas dan latar surface sebagai penutup halaman */
 .site-footer {
     border-top: 1px solid var(--color-border);
+    background-color: var(--color-surface);
 }
 
 .site-footer__inner {
