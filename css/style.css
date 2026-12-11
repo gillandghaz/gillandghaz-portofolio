@@ -406,8 +406,26 @@ main,
     height: 100%;
     overflow: hidden;
     border: 1px solid var(--color-border);
-    border-radius: 0.75rem;
-    background-color: var(--color-bg);
+    border-radius: 1rem;
+    background-color: var(--color-surface);
+    box-shadow: 0 1px 3px var(--color-shadow);
+}
+
+.card:hover,
+.card:focus-within {
+    box-shadow: 0 0.75rem 1.75rem var(--color-shadow);
+}
+
+/* Kartu naik sedikit saat disorot, hanya jika pengguna tidak meminta gerakan dikurangi */
+@media (prefers-reduced-motion: no-preference) {
+    .card {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover,
+    .card:focus-within {
+        transform: translateY(-0.25rem);
+    }
 }
 
 /* Rasio 16:9 dijaga; cover memotong tepi, bukan menggepengkan gambar */
@@ -723,10 +741,12 @@ main,
         flex-direction: row;
     }
 
+    /* Gambar mengisi penuh tinggi kartu; cover memotong tepi, tanpa ruang kosong */
     .card--featured .card__image {
         flex-shrink: 0;
-        align-self: center;
+        align-self: stretch;
         width: 50%;
+        aspect-ratio: auto;
         border-right: 1px solid var(--color-border);
         border-bottom: 0;
     }
