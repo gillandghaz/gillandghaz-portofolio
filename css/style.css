@@ -550,6 +550,29 @@ main,
     font-weight: var(--font-weight-bold);
 }
 
+/* Footer */
+.site-footer {
+    border-top: 1px solid var(--color-border);
+}
+
+.site-footer__inner {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    padding-block: var(--space-md);
+}
+
+.site-footer__text {
+    margin: 0;
+    color: var(--color-text-muted);
+    font-size: 0.875rem;
+}
+
+.site-footer__top {
+    align-self: flex-start;
+    font-size: 0.875rem;
+}
+
 @media (min-width: 768px) {
     .hero__inner {
         flex-direction: row;
@@ -571,6 +594,18 @@ main,
 
     .skill-groups {
         grid-template-columns: repeat(3, 1fr);
+    }
+
+    .site-footer__inner {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        column-gap: var(--space-md);
+    }
+
+    /* Tautan "Kembali ke atas" didorong ke kanan */
+    .site-footer__top {
+        margin-left: auto;
     }
 }
 
