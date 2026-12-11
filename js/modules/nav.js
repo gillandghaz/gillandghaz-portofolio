@@ -67,7 +67,7 @@ export function initNav() {
 
     // Layar melebar melewati breakpoint desktop: tutup menu.
     desktopQuery.addEventListener("change", (event) => {
-        if (event.matshes) {
+        if (event.matches) {
             setMenuOpen(false);
         }
     });
