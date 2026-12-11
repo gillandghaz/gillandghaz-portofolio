@@ -10,6 +10,7 @@
     --color-border: #e2e8f0;
     --color-accent: #1d4ed8;
     --color-on-accent: #ffffff;
+    --color-surface: #f8fafc;
 
     /* Tipografi */
     --font-family-base: "Plus Jakarta Sans", system-ui, sans-serif;
@@ -22,6 +23,7 @@
     --space-md: 1.5rem;
     --space-lg: 3rem;
     --space-xl: 5rem;
+    --space-section: 2rem;;
 
     /* Tata letak */
     --container-max-width: 72rem;
@@ -37,6 +39,7 @@
     --color-border: #334155;
     --color-accent: #60a5fa;
     --color-on-accent: #0f172a;
+    --color-surface: #1e293b;
     color-scheme: dark;
 }
 
@@ -116,7 +119,12 @@ button {
 }
 
 .section {
-    padding-block: var(--space-lg);
+    padding-block: var(--space-section);
+}
+
+/* Section berlatar surface, selang-seling dengan latar biasa */
+.section--surface {
+    background-color: var(--color-surface);
 }
 
 /* Jarak saat melompat ke section, supaya judul tidak tertutup header lengket */
@@ -129,10 +137,22 @@ main,
     :root {
         --container-padding: 2rem;
         --header-height: 4.25rem;
+        --space-section: 3.25rem;
+    }
+}
+
+/* Layar lebar: judul di kolom kiri, isi di kolom kanan (Tentang dan Kontak) */
+@media (min-width: 1024px) {
+    .section__split {
+        display: grid;
+        grid-template-columns: minmax(14rem, 1fr) 2fr;
+        column-gap: var(--space-lg);
+        align-items: start;
     }
 
-    .section {
-        padding-block: var(--space-xl);
+    .section__split .prose,
+    .section__body > :first-child {
+        margin-top: 0;
     }
 }
 
@@ -555,6 +575,17 @@ main,
 
 .section__title {
     font-size: 1.5rem;
+}
+
+/* Garis aksen pendek di bawah judul: hanya hiasan, tanpa teks */
+.section__title::after {
+    content: "";
+    display: block;
+    width: 3rem;
+    height: 0.25rem;
+    margin-top: var(--space-xs);
+    border-radius: 999px;
+    background-color: var(--color-accent);
 }
 
 .section__intro {
