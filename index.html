@@ -67,6 +67,40 @@
             <section class="section" id="projects" aria-labelledby="projects-title">
                 <div class="container">
                     <h2 class="section__title" id="projects-title">Proyek</h2>
+                    <p class="section__intro">Proyek tim tempat saya berkontribusi, proyek pribadi yang saya bangun dengan bantuan AI, dan catatan belajar yang saya tulis sendiri.</p>
+
+                    <!-- Kartu proyek diisi oleh js/modules/projects.js dari js/data/projects.js -->
+                    <ul class="project-list"></ul>
+
+                    <noscript>
+                        <p class="section__intro">Daftar proyek membutuhkan JavaScript. Lihat semua proyek saya di GitHub: <a href="https://github.com/gillandghaz">github.com/gillandghaz</a></p>
+                    </noscript>
+
+                    <!-- Cetakan satu kartu proyek. Tidak tampil sampai disalin oleh JavaScript. -->
+                    <template id="project-card-template">
+                        <li class="project-list__item">
+                            <article class="card">
+                                <img class="card__image" alt="" loading="lazy">
+                                <div class="card__body">
+                                    <p class="card__label"></p>
+                                    <h3 class="card__title"></h3>
+                                    <p class="card__meta"></p>
+                                    <p class="card__description"></p>
+                                    <p class="card__role"><strong>Peran saya:</strong> <span class="card__role-text"></span></p>
+                                    <div class="card__contributions">
+                                        <p><strong>Kontribusi saya:</strong></p>
+                                        <ol class="card__contribution-list"></ol>
+                                    </div>
+                                    <ul class="tag-list" aria-label="Teknologi"></ul>
+                                    <div class="card__actions">
+                                        <a class="button button--primary card__link card__link--demo" target="_blank" rel="noopener">Lihat Demo</a>
+                                        <a class="button button--secondary card__link card__link--repo" target="_blank" rel="noopener">Lihat Repo</a>
+                                    </div>
+                                    <p class="card__note"></p>
+                                </div>
+                            </article>
+                        </li>
+                    </template>
                 </div>
             </section>
 
