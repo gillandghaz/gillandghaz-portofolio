@@ -297,7 +297,7 @@ main,
     margin: 0;
 }
 
-.prose p + p {
+.prose p+p {
     margin-top: var(--space-sm);
 }
 
@@ -397,7 +397,7 @@ main,
     padding-left: var(--space-md);
 }
 
-.timeline__item + .timeline__item {
+.timeline__item+.timeline__item {
     margin-top: var(--space-md);
 }
 
@@ -503,6 +503,18 @@ main,
     list-style: none;
 }
 
+/* Skill: kelompok bertumpuk di HP, tiga kolom mulai 768px */
+.skill-groups {
+    display: grid;
+    gap: var(--space-md);
+    margin-top: var(--space-md);
+}
+
+.skill-group__title {
+    margin: 0 0 var(--space-xs);
+    font-size: 1.125rem;
+}
+
 @media (min-width: 768px) {
     .hero__inner {
         flex-direction: row;
@@ -520,6 +532,10 @@ main,
 
     .section__title {
         font-size: 2rem;
+    }
+
+    .skill-groups {
+        grid-template-columns: repeat(3, 1fr);
     }
 }
 
