@@ -1,4 +1,4 @@
-// Titik masuk Javascript website.
+// Titik masuk JavaScript website.
 import { initNav } from "./modules/nav.js";
 
 initNav();

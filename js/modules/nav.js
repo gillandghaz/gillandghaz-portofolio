@@ -54,6 +54,7 @@ export function initNav() {
         if (nextFocus === null || nextFocus === toggleButton || menu.contains(nextFocus)) {
             return;
         }
+        
         setMenuOpen(false);
     });
 

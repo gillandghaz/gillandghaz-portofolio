@@ -71,6 +71,7 @@ a {
     }
 }
 
+/* Menyembunyikan teks secara visual, tetapi tetap dibaca pembaca layar */
 .visually-hidden {
     position: absolute;
     width: 1px;
@@ -181,7 +182,7 @@ main,
     text-decoration: underline;
 }
 
-/* Tombol menu: hanya tampil di HP dan hanya jika Javascript aktif */
+/* Tombol menu: hanya tampil di HP dan hanya jika JavaScript aktif */
 .nav-toggle {
     display: none;
 }
