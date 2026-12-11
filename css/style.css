@@ -297,7 +297,7 @@ main,
     margin: 0;
 }
 
-.prose p+p {
+.prose p + p {
     margin-top: var(--space-sm);
 }
 
@@ -397,7 +397,7 @@ main,
     padding-left: var(--space-md);
 }
 
-.timeline__item+.timeline__item {
+.timeline__item + .timeline__item {
     margin-top: var(--space-md);
 }
 
