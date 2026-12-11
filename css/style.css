@@ -497,7 +497,7 @@ main,
 
     .card--featured .card__image {
         flex-shrink: 0;
-        align-self: flex-start;
+        align-self: center;
         width: 50%;
         border-right: 1px solid var(--color-border);
         border-bottom: 0;
