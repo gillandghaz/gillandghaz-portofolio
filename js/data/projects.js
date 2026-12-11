@@ -22,8 +22,8 @@ export const projects = [
         image: {
             src: "assets/images/project-srifoton.webp",
             alt: "Halaman utama website SRIFOTON 2026",
-            width: 1600,
-            height: 900,
+            width: 1280,
+            height: 720,
         },
     },
         {
