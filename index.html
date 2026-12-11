@@ -6,6 +6,7 @@
         <title>Gilland Ghazali Hartono — Portofolio</title>
         <meta name="description" content="Portofolio Gilland Ghazali Hartono, mahasiswa Teknik Informatika Universitas Sriwijaya yang sedang belajar web development.">
         <script>document.documentElement.classList.add("js");</script>
+        <link rel="icon" href="favicon.svg" type="image/svg+xml">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&display=swap">
@@ -37,14 +38,29 @@
 
         <main id="main-content">
             <section class="hero" aria-labelledby="hero-title">
-                <div class="container">
-                    <h1 class="hero__title" id="hero-title">Gilland Ghazali Hartono</h1>
+                <div class="container hero__inner">
+                    <div class="hero__content">
+                        <p class="hero__greeting">Halo, saya</p>
+                        <h1 class="hero__title" id="hero-title">Gilland Ghazali Hartono</h1>
+                        <p class="hero__meta">Mahasiswa Teknik Informatika · Universitas Sriwijaya · Angkatan 2026</p>
+                        <p class="hero__tagline">Belajar membangun web dari dasar, dan sudah ikut berkontribusi di proyek tim nyata.</p>
+                        <div class="hero__actions">
+                            <a class="button button--primary" href="#projects">Lihat Proyek</a>
+                            <a class="button button--secondary" href="#contact">Hubungi Saya</a>
+                        </div>
+                    </div>
+                    <img class="hero__photo" src="assets/images/profile-photo.webp" alt="Foto Gilland Ghazali Hartono" width="640" height="640">
                 </div>
             </section>
 
             <section class="section" id="about" aria-labelledby="about-title">
                 <div class="container">
                     <h2 class="section__title" id="about-title">Tentang Saya</h2>
+                    <div class="prose">
+                        <p>Saya lulusan Pesantren MILBoS tahun 2026. Karena keterbatasan fasilitas di pesantren, saya baru mulai belajar coding dengan serius setelah lulus. Sekarang saya kuliah di Teknik Informatika Universitas Sriwijaya dan belajar dari dasar: HTML, CSS, dan Git, lalu JavaScript, Java, dan SQL.</p>
+                        <p>Pengalaman pertama saya bekerja dalam tim pengembang adalah sebagai Software Engineer Volunteer di website SRIFOTON 2026. Di sana saya belajar mengerjakan tugas dari issue, membuat pull request, dan menerima review dari tim.</p>
+                        <p>Ke depannya, saya ingin membangun aplikasi web yang benar-benar dipakai dan bermanfaat bagi orang-orang di sekitar saya. Karena itu, saya mendaftar ke GDGoC UNSRI agar bisa belajar bersama dan berkontribusi di proyek nyata.</p>
+                    </div>
                 </div>
             </section>
 

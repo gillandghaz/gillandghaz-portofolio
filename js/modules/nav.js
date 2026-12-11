@@ -15,6 +15,7 @@ export function initNav() {
 
     // Berhenti jika elemen tidak ditemukan, supaya tidak muncul error.
     if (!toggleButton || !label || !menu) {
+        console.warn("initNav: elemen menu (.nav-toggle, .nav-toggle__label, atau .site-nav) tidak ditemukan. Menu HP tidak aktif.");
         return;
     }
 
