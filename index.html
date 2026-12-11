@@ -1,137 +1,181 @@
 <!DOCTYPE html>
 <html lang="id">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Gilland Ghazali Hartono — Portofolio</title>
-        <meta name="description" content="Portofolio Gilland Ghazali Hartono, mahasiswa Teknik Informatika Universitas Sriwijaya yang sedang belajar web development.">
-        <script>document.documentElement.classList.add("js");</script>
-        <link rel="icon" href="favicon.svg" type="image/svg+xml">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&display=swap">
-        <link rel="stylesheet" href="css/style.css">
-        <script type="module" src="js/main.js"></script>
-    </head>
-    <body>
-        <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
 
-        <header class="site-header">
-            <div class="container site-header__inner">
-                <a class="site-header__brand" href="#top">Gilland</a>
-                <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-                    <span class="nav-toggle__icon" aria-hidden="true"></span>
-                    <span class="nav-toggle__label visually-hidden">Buka menu</span>
-                </button>
-                <nav class="site-nav" id="site-nav">
-                    <ul class="site-nav__list">
-                        <li><a class="site-nav__link" href="#about">Tentang</a></li>
-                        <li><a class="site-nav__link" href="#projects">Proyek</a></li>
-                        <li><a class="site-nav__link" href="#experience">Pengalaman</a></li>
-                        <li><a class="site-nav__link" href="#skills">Skill</a></li>
-                        <li><a class="site-nav__link" href="#education">Pendidikan</a></li>
-                        <li><a class="site-nav__link" href="#contact">Kontak</a></li>
-                    </ul>
-                </nav>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gilland Ghazali Hartono — Portofolio</title>
+    <meta name="description"
+        content="Portofolio Gilland Ghazali Hartono, mahasiswa Teknik Informatika Universitas Sriwijaya yang sedang belajar web development.">
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <a class="site-header__brand" href="#top">Gilland</a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span class="nav-toggle__icon" aria-hidden="true"></span>
+                <span class="nav-toggle__label visually-hidden">Buka menu</span>
+            </button>
+            <nav class="site-nav" id="site-nav">
+                <ul class="site-nav__list">
+                    <li><a class="site-nav__link" href="#about">Tentang</a></li>
+                    <li><a class="site-nav__link" href="#projects">Proyek</a></li>
+                    <li><a class="site-nav__link" href="#experience">Pengalaman</a></li>
+                    <li><a class="site-nav__link" href="#skills">Skill</a></li>
+                    <li><a class="site-nav__link" href="#education">Pendidikan</a></li>
+                    <li><a class="site-nav__link" href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <p class="hero__greeting">Halo, saya</p>
+                    <h1 class="hero__title" id="hero-title">Gilland Ghazali Hartono</h1>
+                    <p class="hero__meta">Mahasiswa Teknik Informatika · Universitas Sriwijaya · Angkatan 2026</p>
+                    <p class="hero__tagline">Belajar membangun web dari dasar, dan sudah ikut berkontribusi di proyek
+                        tim nyata.</p>
+                    <div class="hero__actions">
+                        <a class="button button--primary" href="#projects">Lihat Proyek</a>
+                        <a class="button button--secondary" href="#contact">Hubungi Saya</a>
+                    </div>
+                </div>
+                <img class="hero__photo" src="assets/images/profile-photo.webp" alt="Foto Gilland Ghazali Hartono"
+                    width="640" height="640">
             </div>
-        </header>
+        </section>
 
-        <main id="main-content">
-            <section class="hero" aria-labelledby="hero-title">
-                <div class="container hero__inner">
-                    <div class="hero__content">
-                        <p class="hero__greeting">Halo, saya</p>
-                        <h1 class="hero__title" id="hero-title">Gilland Ghazali Hartono</h1>
-                        <p class="hero__meta">Mahasiswa Teknik Informatika · Universitas Sriwijaya · Angkatan 2026</p>
-                        <p class="hero__tagline">Belajar membangun web dari dasar, dan sudah ikut berkontribusi di proyek tim nyata.</p>
-                        <div class="hero__actions">
-                            <a class="button button--primary" href="#projects">Lihat Proyek</a>
-                            <a class="button button--secondary" href="#contact">Hubungi Saya</a>
-                        </div>
-                    </div>
-                    <img class="hero__photo" src="assets/images/profile-photo.webp" alt="Foto Gilland Ghazali Hartono" width="640" height="640">
+        <section class="section" id="about" aria-labelledby="about-title">
+            <div class="container">
+                <h2 class="section__title" id="about-title">Tentang Saya</h2>
+                <div class="prose">
+                    <p>Saya lulusan Pesantren MILBoS tahun 2026. Karena keterbatasan fasilitas di pesantren, saya baru
+                        mulai belajar coding dengan serius setelah lulus. Sekarang saya kuliah di Teknik Informatika
+                        Universitas Sriwijaya dan belajar dari dasar: HTML, CSS, dan Git, lalu JavaScript, Java, dan
+                        SQL.</p>
+                    <p>Pengalaman pertama saya bekerja dalam tim pengembang adalah sebagai Software Engineer Volunteer
+                        di website SRIFOTON 2026. Di sana saya belajar mengerjakan tugas dari issue, membuat pull
+                        request, dan menerima review dari tim.</p>
+                    <p>Ke depannya, saya ingin membangun aplikasi web yang benar-benar dipakai dan bermanfaat bagi
+                        orang-orang di sekitar saya. Karena itu, saya mendaftar ke GDGoC UNSRI agar bisa belajar bersama
+                        dan berkontribusi di proyek nyata.</p>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <section class="section" id="about" aria-labelledby="about-title">
-                <div class="container">
-                    <h2 class="section__title" id="about-title">Tentang Saya</h2>
-                    <div class="prose">
-                        <p>Saya lulusan Pesantren MILBoS tahun 2026. Karena keterbatasan fasilitas di pesantren, saya baru mulai belajar coding dengan serius setelah lulus. Sekarang saya kuliah di Teknik Informatika Universitas Sriwijaya dan belajar dari dasar: HTML, CSS, dan Git, lalu JavaScript, Java, dan SQL.</p>
-                        <p>Pengalaman pertama saya bekerja dalam tim pengembang adalah sebagai Software Engineer Volunteer di website SRIFOTON 2026. Di sana saya belajar mengerjakan tugas dari issue, membuat pull request, dan menerima review dari tim.</p>
-                        <p>Ke depannya, saya ingin membangun aplikasi web yang benar-benar dipakai dan bermanfaat bagi orang-orang di sekitar saya. Karena itu, saya mendaftar ke GDGoC UNSRI agar bisa belajar bersama dan berkontribusi di proyek nyata.</p>
-                    </div>
-                </div>
-            </section>
+        <section class="section" id="projects" aria-labelledby="projects-title">
+            <div class="container">
+                <h2 class="section__title" id="projects-title">Proyek</h2>
+                <p class="section__intro">Proyek tim tempat saya berkontribusi, proyek pribadi yang saya bangun dengan
+                    bantuan AI, dan catatan belajar yang saya tulis sendiri.</p>
 
-            <section class="section" id="projects" aria-labelledby="projects-title">
-                <div class="container">
-                    <h2 class="section__title" id="projects-title">Proyek</h2>
-                    <p class="section__intro">Proyek tim tempat saya berkontribusi, proyek pribadi yang saya bangun dengan bantuan AI, dan catatan belajar yang saya tulis sendiri.</p>
+                <!-- Kartu proyek diisi oleh js/modules/projects.js dari js/data/projects.js -->
+                <ul class="project-list"></ul>
 
-                    <!-- Kartu proyek diisi oleh js/modules/projects.js dari js/data/projects.js -->
-                    <ul class="project-list"></ul>
+                <noscript>
+                    <p class="section__intro">Daftar proyek membutuhkan JavaScript. Lihat semua proyek saya di GitHub:
+                        <a href="https://github.com/gillandghaz">github.com/gillandghaz</a></p>
+                </noscript>
 
-                    <noscript>
-                        <p class="section__intro">Daftar proyek membutuhkan JavaScript. Lihat semua proyek saya di GitHub: <a href="https://github.com/gillandghaz">github.com/gillandghaz</a></p>
-                    </noscript>
-
-                    <!-- Cetakan satu kartu proyek. Tidak tampil sampai disalin oleh JavaScript. -->
-                    <template id="project-card-template">
-                        <li class="project-list__item">
-                            <article class="card">
-                                <img class="card__image" alt="" loading="lazy">
-                                <div class="card__body">
-                                    <p class="card__label"></p>
-                                    <h3 class="card__title"></h3>
-                                    <p class="card__meta"></p>
-                                    <p class="card__description"></p>
-                                    <p class="card__role"><strong>Peran saya:</strong> <span class="card__role-text"></span></p>
-                                    <div class="card__contributions">
-                                        <p><strong>Kontribusi saya:</strong></p>
-                                        <ol class="card__contribution-list"></ol>
-                                    </div>
-                                    <ul class="tag-list" aria-label="Teknologi"></ul>
-                                    <div class="card__actions">
-                                        <a class="button button--primary card__link card__link--demo" target="_blank" rel="noopener">Lihat Demo</a>
-                                        <a class="button button--secondary card__link card__link--repo" target="_blank" rel="noopener">Lihat Repo</a>
-                                    </div>
-                                    <p class="card__note"></p>
+                <!-- Cetakan satu kartu proyek. Tidak tampil sampai disalin oleh JavaScript. -->
+                <template id="project-card-template">
+                    <li class="project-list__item">
+                        <article class="card">
+                            <img class="card__image" alt="" loading="lazy">
+                            <div class="card__body">
+                                <p class="card__label"></p>
+                                <h3 class="card__title"></h3>
+                                <p class="card__meta"></p>
+                                <p class="card__description"></p>
+                                <p class="card__role"><strong>Peran saya:</strong> <span class="card__role-text"></span>
+                                </p>
+                                <div class="card__contributions">
+                                    <p><strong>Kontribusi saya:</strong></p>
+                                    <ol class="card__contribution-list"></ol>
                                 </div>
-                            </article>
-                        </li>
-                    </template>
-                </div>
-            </section>
+                                <ul class="tag-list" aria-label="Teknologi"></ul>
+                                <div class="card__actions">
+                                    <a class="button button--primary card__link card__link--demo" target="_blank"
+                                        rel="noopener">Lihat Demo</a>
+                                    <a class="button button--secondary card__link card__link--repo" target="_blank"
+                                        rel="noopener">Lihat Repo</a>
+                                </div>
+                                <p class="card__note"></p>
+                            </div>
+                        </article>
+                    </li>
+                </template>
+            </div>
+        </section>
 
-            <section class="section" id="experience" aria-labelledby="experience-title">
-                <div class="container">
-                    <h2 class="section__title" id="experience-title">Pengalaman</h2>
-                </div>
-            </section>
+        <section class="section" id="experience" aria-labelledby="experience-title">
+            <div class="container">
+                <h2 class="section__title" id="experience-title">Pengalaman</h2>
+                <ol class="timeline">
+                    <li class="timeline__item">
+                        <h3 class="timeline__title">Software Engineer Volunteer</h3>
+                        <p class="timeline__subtitle">Website SRIFOTON 2026 · HMIF UNSRI</p>
+                        <p class="timeline__period"><time datetime="2026-08">Agu 2026</time> – <time
+                                datetime="2026-10">Okt 2026</time></p>
+                        <p class="timeline__description">Bekerja dalam tim sekitar 8 orang lewat GitHub Issues, branch,
+                            dan pull request. Rincian kontribusi saya ada di bagian Proyek.</p>
+                    </li>
+                    <li class="timeline__item">
+                        <h3 class="timeline__title">Anggota Divisi Kurikulum</h3>
+                        <p class="timeline__subtitle">OSMI (Organisasi Santri MILBoS)</p>
+                        <p class="timeline__period"><time datetime="2024-08">Agu 2024</time> – <time
+                                datetime="2025-08">Agu 2025</time></p>
+                        <p class="timeline__description">Membantu menyusun dan menjalankan program kurikulum untuk
+                            santri.</p>
+                    </li>
+                    <li class="timeline__item">
+                        <h3 class="timeline__title">Tim Sponsorship</h3>
+                        <p class="timeline__subtitle">MILBoS Youth Festival (MYFEST)</p>
+                        <p class="timeline__period"><time datetime="2024-08">Agu 2024</time> – <time
+                                datetime="2025-08">Agu 2025</time></p>
+                        <p class="timeline__description">Mencari dan menghubungi calon sponsor untuk mendukung pendanaan
+                            acara.</p>
+                    </li>
+                </ol>
 
-            <section class="section" id="skills" aria-labelledby="skills-title">
-                <div class="container">
-                    <h2 class="section__title" id="skills-title">Skill</h2>
-                </div>
-            </section>
+            </div>
+        </section>
 
-            <section class="section" id="education" aria-labelledby="education-title">
-                <div class="container">
-                    <h2 class="section__title" id="education-title">Pendidikan</h2>
-                </div>
-            </section>
+        <section class="section" id="skills" aria-labelledby="skills-title">
+            <div class="container">
+                <h2 class="section__title" id="skills-title">Skill</h2>
+            </div>
+        </section>
 
-            <section class="section" id="contact" aria-labelledby="contact-title">
-                <div class="container">
-                    <h2 class="section__title" id="contact-title">Kontak</h2>
-                </div>
-            </section>
-        </main>
+        <section class="section" id="education" aria-labelledby="education-title">
+            <div class="container">
+                <h2 class="section__title" id="education-title">Pendidikan</h2>
+            </div>
+        </section>
 
-        <footer class="site-footer">
-            <!-- Isi footer ditambahkan di tahap berikutnya -->
-        </footer>
-    </body>
+        <section class="section" id="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <h2 class="section__title" id="contact-title">Kontak</h2>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <!-- Isi footer ditambahkan di tahap berikutnya -->
+    </footer>
+</body>
+
 </html>
-
