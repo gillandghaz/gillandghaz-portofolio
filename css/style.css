@@ -301,7 +301,6 @@ main,
     margin-top: var(--space-sm);
 }
 
-
 /* Daftar tag: label kecil, dipakai di kartu proyek dan nanti di section Skill */
 .tag-list {
     display: flex;
@@ -443,7 +442,6 @@ main,
     font-size: 1.5rem;
 }
 
-
 .section__intro {
     max-width: 65ch;
     margin: var(--space-sm) 0 0;
@@ -477,7 +475,6 @@ main,
         font-size: 2rem;
     }
 }
-
 
 /* Breakpoint kedua 1024px: di bawah lebar ini, tiga kolom hanya menyisakan
    sekitar 218px per kartu (di lebar 768px), terlalu sempit untuk teks dan dua tombol. */
