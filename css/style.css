@@ -71,6 +71,16 @@ a {
     }
 }
 
+/* Tombol tidak mewarisi font halaman secara bawaan browser */
+button {
+    font: inherit;
+}
+
+/* Atribut hidden selalu menang, walaupun class lain mengatur display */
+[hidden] {
+    display: none !important;
+}
+
 /* Menyembunyikan teks secara visual, tetapi tetap dibaca pembaca layar */
 .visually-hidden {
     position: absolute;
@@ -430,6 +440,17 @@ main,
     font-size: 0.875rem;
 }
 
+/* Salin email: tombol dan pesan status di bawahnya */
+.copy-email {
+    margin-top: var(--space-md);
+}
+
+.copy-email__status {
+    min-height: 1.6em;
+    margin: var(--space-xs) 0 0;
+    color: var(--color-text-muted);
+}
+
 /* ==========================================================
    5. Section
    ========================================================== */
@@ -513,6 +534,20 @@ main,
 .skill-group__title {
     margin: 0 0 var(--space-xs);
     font-size: 1.125rem;
+}
+
+/* Kontak: tautan bertumpuk, area sentuh minimal 44px */
+.contact-list {
+    margin: var(--space-md) 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.contact-list__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    font-weight: var(--font-weight-bold);
 }
 
 @media (min-width: 768px) {
