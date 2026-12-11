@@ -29,6 +29,17 @@
     --header-height: 5rem;
 }
 
+/* Mode gelap: hanya nilai warna yang diganti. data-theme dipasang oleh script di <head>. */
+:root[data-theme="dark"] {
+    --color-bg: #0f172a;
+    --color-text: #e2e8f0;
+    --color-text-muted: #94a3b8;
+    --color-border: #334155;
+    --color-accent: #60a5fa;
+    --color-on-accent: #0f172a;
+    color-scheme: dark;
+}
+
 /* ==========================================================
    2. Dasar
    ========================================================== */
@@ -192,6 +203,33 @@ main,
     text-decoration: underline;
 }
 
+/* Tombol ganti tema: di HP berada di kiri tombol menu, di layar lebar paling kanan */
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin-left: auto;
+    padding: 0;
+    border: 0;
+    border-radius: 0.25rem;
+    background-color: transparent;
+    color: var(--color-text);
+    cursor: pointer;
+}
+
+/* Ikon menunjukkan tema tujuan: bulan di mode terang, matahari di mode gelap */
+.theme-toggle__icon--sun,
+:root[data-theme="dark"] .theme-toggle__icon--moon {
+    display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle__icon--sun {
+    display: block;
+}
+
+
 /* Tombol menu: hanya tampil di HP dan hanya jika JavaScript aktif */
 .nav-toggle {
     display: none;
@@ -255,6 +293,16 @@ main,
 
     .js .site-nav__list {
         flex-direction: row;
+    }
+
+    /* Di layar lebar: menu di kanan nama, tombol tema paling kanan */
+    .site-nav {
+        margin-left: auto;
+    }
+
+    .theme-toggle {
+        order: 1;
+        margin-left: 0;
     }
 }
 
